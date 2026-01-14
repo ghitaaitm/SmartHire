@@ -2,7 +2,7 @@
 ============================================================================
 SMARTHIRE - CV Indexer Module (FIXED)
 Indexation automatique des CV avec preprocessing NLP
-CORRECTION APPLIQUÉE : Toutes les erreurs 'annees' → 'annees_experience'
+
 ============================================================================
 """
 
